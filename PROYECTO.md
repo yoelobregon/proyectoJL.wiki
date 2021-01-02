@@ -16,7 +16,7 @@ El proyecto se enfocara en realizar un sistema de ventas de ropas en linea, lo q
 
 ![image](https://user-images.githubusercontent.com/66766177/103465618-b1544100-4d0b-11eb-8bef-bebbd22cee41.png)
 ![image](https://user-images.githubusercontent.com/75326928/103465728-92a27a00-4d0c-11eb-88ae-3cb2e62a9170.png)
-![image](https://user-images.githubusercontent.com/75326928/103465771-caa9bd00-4d0c-11eb-8ef7-001e07e299d9.png)
+![image](https://user-images.githubusercontent.com/75326928/103465871-9c78ad00-4d0d-11eb-8e31-f07381c3e6ce.png)
 ![image](https://user-images.githubusercontent.com/75326928/103465797-05abf080-4d0d-11eb-9b29-1fb67e9c9be4.png)
 ## Login
 ![image](https://user-images.githubusercontent.com/75326928/103465831-49065f00-4d0d-11eb-9248-acca5c8a80e4.png)
