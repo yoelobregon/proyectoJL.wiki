@@ -14,5 +14,5 @@ El proyecto se enfocara en realizar un sistema de ventas de ropas en linea, lo q
 
 ## Maquetación:
 
-
+![image](https://user-images.githubusercontent.com/66766177/103465618-b1544100-4d0b-11eb-8bef-bebbd22cee41.png)
 
