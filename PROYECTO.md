@@ -6,7 +6,8 @@ El proyecto se enfocara en realizar un sistema de ventas de ropas en linea, lo q
 * Empleados
 * Clientes
 ## Recursos:
-* Bootstrap 
+* Bootstrap 3.7
+*
 
 ## Modelo De Datos:
 
