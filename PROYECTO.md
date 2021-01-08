@@ -7,8 +7,7 @@ El proyecto se enfocara en realizar un sistema de ventas de ropas en linea, lo q
 * Clientes
 ## Recursos:
 * Bootstrap 3.7
-*
-
+* jQuery v3.2.1
 ## Modelo De Datos:
 
 ![WhatsApp Image 2020-12-30 at 5 36 36 PM](https://user-images.githubusercontent.com/66766177/103385349-fa1bb800-4ac7-11eb-844d-b86d9848aa1f.jpeg)
